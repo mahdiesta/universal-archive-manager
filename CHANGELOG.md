@@ -64,5 +64,5 @@ Major release: end-to-end automated cracking. Verified against 21 of 22 challeng
 - Path traversal protection.
 - Manual password-cracking *guide* generator (`-p`) — no automation.
 
-[2.1.0]: https://github.com/xl337x/universal-archive-manager/releases/tag/v2.1.0
-[2.0.0]: https://github.com/xl337x/universal-archive-manager/releases/tag/v2.0.0
+[2.1.0]: https://github.com/mahdiesta/universal-archive-manager/releases/tag/v2.1.0
+[2.0.0]: https://github.com/mahdiesta/universal-archive-manager/releases/tag/v2.0.0
